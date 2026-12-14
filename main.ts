@@ -1,0 +1,1 @@
+s=require('fs'),[f]=s.globSync('/in*/*'),s.writeFileSync(`/output/${f.slice(7,-2)}out`,`${s.readFileSync(f)}`.replace(/\d+\n|(\w)\1*/g,(m,c)=>c?m.length+c:''))
